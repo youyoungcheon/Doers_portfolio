@@ -1,0 +1,15 @@
+{
+  "video_id": "fx005_lowconf",
+  "title": "가을 니트 추천",
+  "has_transcript": true,
+  "description": "가을맞이 추천템 영상입니다",
+  "chapters": [
+    {"title": "인트로", "start": 0},
+    {"title": "브랜드씨 울 니트", "start": 190}
+  ],
+  "cues": [
+    {"start": 60, "end": 70, "text": "가을에 입기 좋은 니트 몇 개 가져왔어요"},
+    {"start": 190, "end": 205, "text": "여기 이거는 진짜 자주 입는 건데요"},
+    {"start": 205, "end": 225, "text": "촉감이 부드럽고 보풀이 잘 안 나요"}
+  ]
+}

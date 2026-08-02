@@ -1,0 +1,25 @@
+{
+  "labels": [
+    {"id": "req-001", "expected_type": "자동화", "expected_route": "workflow", "should_ask_back": false},
+    {"id": "req-002", "expected_type": "영상제작", "expected_route": "immediate", "should_ask_back": false},
+    {"id": "req-003", "expected_type": "데이터추출", "expected_route": "workflow", "should_ask_back": false},
+    {"id": "req-004", "expected_type": "리서치", "expected_route": "immediate", "should_ask_back": false},
+    {"id": "req-005", "expected_type": "일회성잡무", "expected_route": "ask_back", "should_ask_back": true},
+    {"id": "req-006", "expected_type": "자동화", "expected_route": "workflow", "should_ask_back": false},
+    {"id": "req-007", "expected_type": "영상제작", "expected_route": "immediate", "should_ask_back": false},
+    {"id": "req-008", "expected_type": "설문", "expected_route": "immediate", "should_ask_back": false},
+    {"id": "req-009", "expected_type": "리서치", "expected_route": "immediate", "should_ask_back": false},
+    {"id": "req-010", "expected_type": "자동화", "expected_route": "workflow", "should_ask_back": false},
+    {"id": "req-011", "expected_type": "일회성잡무", "expected_route": "ask_back", "should_ask_back": true},
+    {"id": "req-012", "expected_type": "영상제작", "expected_route": "immediate", "should_ask_back": false},
+    {"id": "req-013", "expected_type": "데이터추출", "expected_route": "immediate", "should_ask_back": false},
+    {"id": "req-014", "expected_type": "자동화", "expected_route": "workflow", "should_ask_back": false},
+    {"id": "req-015", "expected_type": "자동화", "expected_route": "workflow", "should_ask_back": false},
+    {"id": "req-016", "expected_type": "리서치", "expected_route": "immediate", "should_ask_back": false},
+    {"id": "req-017", "expected_type": "자동화", "expected_route": "workflow", "should_ask_back": false},
+    {"id": "req-018", "expected_type": "영상제작", "expected_route": "immediate", "should_ask_back": false},
+    {"id": "req-019", "expected_type": "일회성잡무", "expected_route": "ask_back", "should_ask_back": true},
+    {"id": "req-020", "expected_type": "자동화", "expected_route": "workflow", "should_ask_back": false}
+  ],
+  "note": "라벨은 작성자 1인의 판단. 실제 운영 시 AX팀 담당자 라벨 20건으로 교체 후 /eval 재측정 (구조는 동일)"
+}

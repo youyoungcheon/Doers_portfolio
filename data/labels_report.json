@@ -1,0 +1,8 @@
+{
+  "expected_anomalies": [
+    {"brand": "BRAND_A", "week": "2026-W29", "kind": "creator_concentration", "note": "@a_cr01 급등, 브랜드 매출 50% 초과"},
+    {"brand": "BRAND_B", "week": "2026-W30", "kind": "wow_gmv", "note": "전주 대비 -40% 이상 하락"},
+    {"brand": "BRAND_C", "week": "2026-W30", "kind": "impr_up_conv_down", "note": "노출 +40% 이상 증가하는데 전환 감소"}
+  ],
+  "note": "gen_sales.py 가 의도적으로 심은 3건. 이 외에 파생 이상치(BRAND_A W30 급등 반작용 하락 등)는 산술적으로 실재하므로 오탐으로 치지 않는다."
+}

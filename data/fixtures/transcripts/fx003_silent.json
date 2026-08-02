@@ -1,0 +1,14 @@
+{
+  "video_id": "fx003_silent",
+  "title": "GRWM 데일리룩",
+  "has_transcript": true,
+  "description": "이스트라운지 슬랙스 https://zvzo.com/brand/e?utm_content=e-slacks\n그리드나인 스니커즈 https://zvzo.com/brand/g?utm_content=g-sneaker",
+  "chapters": [],
+  "cues": [
+    {"start": 30, "end": 40, "text": "오늘 데일리룩 준비해봤어요"},
+    {"start": 90, "end": 110, "text": "바지는 이스트라운지 와이드 슬랙스예요 허리가 편해요"},
+    {"start": 150, "end": 160, "text": "신발은 이거 신고 나가면 돼요"},
+    {"start": 200, "end": 210, "text": "그럼 다녀올게요"}
+  ],
+  "_note": "그리드나인 스니커즈는 화면에만 노출되고 발화가 없다는 설정 → 텍스트 방식이 구조적으로 놓치는 케이스"
+}

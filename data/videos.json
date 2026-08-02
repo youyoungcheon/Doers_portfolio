@@ -1,0 +1,13 @@
+{
+  "videos": [
+    {"video_id": "p130-EhMYCk", "source": "youtube", "url": "https://www.youtube.com/watch?v=p130-EhMYCk", "note": "실제 검증 영상 (UNIQLO). 자막을 yt-dlp로 실시간 취득. 라벨은 사람이 영상 보며 작성해야 함 (TODO)"},
+    {"video_id": "fx001_haul", "source": "fixture", "fixture": "data/fixtures/transcripts/fx001_haul.json", "note": "기본 케이스: 2개 브랜드 발화+링크, 오탐 유도 문구 포함"},
+    {"video_id": "fx002_alias", "source": "fixture", "fixture": "data/fixtures/transcripts/fx002_alias.json", "note": "별칭/오철자 케이스: 유니끌로, 죠거"},
+    {"video_id": "fx003_silent", "source": "fixture", "fixture": "data/fixtures/transcripts/fx003_silent.json", "note": "무발화 노출 1건 포함 → 텍스트 방식의 구조적 미검출 측정"},
+    {"video_id": "fx004_notranscript", "source": "fixture", "fixture": "data/fixtures/transcripts/fx004_notranscript.json", "note": "자막 없음 → 검증 불가 FLAG"},
+    {"video_id": "fx005_lowconf", "source": "fixture", "fixture": "data/fixtures/transcripts/fx005_lowconf.json", "note": "상품명 미발화, 챕터명으로만 추정 → low confidence"},
+    {"video_id": "fx006_shorts", "source": "fixture", "fixture": "data/fixtures/transcripts/fx006_shorts.json", "note": "쇼츠형: 발화 없음, 설명란 링크만"},
+    {"video_id": "fx007_nolink", "source": "fixture", "fixture": "data/fixtures/transcripts/fx007_nolink.json", "note": "언급 있으나 링크 없음"},
+    {"video_id": "fx008_multi", "source": "fixture", "fixture": "data/fixtures/transcripts/fx008_multi.json", "note": "3개 브랜드, 링크 3개 중 1개 미매핑 URL, 오탐 유도 문구 포함"}
+  ]
+}

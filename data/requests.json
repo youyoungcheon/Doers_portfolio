@@ -1,0 +1,24 @@
+{
+  "requests": [
+    {"id": "req-001", "text": "브랜드별 주간 리포트 매주 월요일에 보내야 하는데 지금 수작업으로 해요. 한 번에 2시간씩 걸립니다.", "requester": "H1", "channel": "#ax-request"},
+    {"id": "req-002", "text": "이번에 입점한 브랜드 로고 시안 3개만 뽑아줄 수 있나요", "requester": "H2", "channel": "#ax-request"},
+    {"id": "req-003", "text": "크리에이터들이 정산 언제 되냐고 자꾸 물어보는데 정리된 게 없나요", "requester": "H3", "channel": "#ax-request"},
+    {"id": "req-004", "text": "경쟁사들 커미션 좀 알아봐 주세요", "requester": "H4", "channel": "#ax-request"},
+    {"id": "req-005", "text": "콘텐츠 검수 기준 좀 문서로 만들어주실 수 있나요", "requester": "H5", "channel": "#ax-request"},
+    {"id": "req-006", "text": "매번 입점 브랜드 계약서에서 커미션율이랑 정산주기 뽑아서 시트에 옮기는데 자동으로 안 될까요? 건당 20분쯤 걸리고 주에 10건 정도예요.", "requester": "H6", "channel": "#ax-request"},
+    {"id": "req-007", "text": "크리에이터 온보딩 안내 영상 하나 만들어 주세요. 다음 주 온보딩 세션에서 씁니다.", "requester": "H7", "channel": "#ax-request"},
+    {"id": "req-008", "text": "브랜드 담당자들 대상으로 신규 기능 만족도 설문 돌리고 싶어요. 문항은 대충 생각해둔 게 있어요.", "requester": "H8", "channel": "#ax-request"},
+    {"id": "req-009", "text": "틱톡 쪽 커머스 정책 최근 변경사항 리서치 부탁드려요. 이번 주 금요일 임원 보고에 들어갑니다.", "requester": "H9", "channel": "#ax-request"},
+    {"id": "req-010", "text": "매주 크리에이터 셀렉션 후보 명단을 시트로 정리하는데, 조건 걸어서 자동으로 뽑히게 하고 싶어요. 지금은 세 명이 반나절씩 씁니다.", "requester": "H10", "channel": "#ax-request"},
+    {"id": "req-011", "text": "이거 좀 도와주세요", "requester": "H11", "channel": "#ax-request"},
+    {"id": "req-012", "text": "브랜드 미팅 때 쓸 소개 슬라이드 한 장만 오늘 중으로 만들어 주실 수 있나요", "requester": "H12", "channel": "#ax-request"},
+    {"id": "req-013", "text": "지난 분기 정산 데이터에서 브랜드별 상위 크리에이터 목록 뽑아주세요. 일회성입니다.", "requester": "H13", "channel": "#ax-request"},
+    {"id": "req-014", "text": "매일 아침 전일 GMV 요약을 슬랙으로 받아보고 싶어요. 지금은 대시보드 들어가서 직접 봅니다.", "requester": "H14", "channel": "#ax-request"},
+    {"id": "req-015", "text": "크리에이터 만족도 조사를 분기마다 하는데 매번 폼 만들고 결과 정리하는 게 일입니다. 반복이라 자동화되면 좋겠어요.", "requester": "H15", "channel": "#ax-request"},
+    {"id": "req-016", "text": "해외 라이브커머스 성공 사례 좀 찾아봐 주세요. 급하진 않아요.", "requester": "H16", "channel": "#ax-request"},
+    {"id": "req-017", "text": "신규 브랜드 입점 문의가 메일로 오는데, 매번 같은 질문에 같은 답을 복붙합니다. 하루 5건쯤 돼요.", "requester": "H17", "channel": "#ax-request"},
+    {"id": "req-018", "text": "다음 주 행사 현수막 시안 하나 부탁드려요.", "requester": "H18", "channel": "#ax-request"},
+    {"id": "req-019", "text": "정산 시스템 개선이 필요할 것 같아요.", "requester": "H19", "channel": "#ax-request"},
+    {"id": "req-020", "text": "크리에이터 콘텐츠 URL 모아둔 시트에서 조회수랑 좋아요 수를 매주 갱신하고 싶어요. 지금은 인턴이 하나씩 열어봅니다. 300개쯤 됩니다.", "requester": "H20", "channel": "#ax-request"}
+  ]
+}

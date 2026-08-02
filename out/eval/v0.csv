@@ -1,0 +1,14 @@
+section,metric,value
+check,언급 검출률,1.0
+check,타임스탬프 평균오차(s),0.0
+check,오탐률,0.29
+check,근거 인용률,0.93
+check,링크 매칭 정확도,1.0
+check,판정(verdict) 일치율,0.88
+check,"구조적 미검출(공시, 건)",2
+report,수치 정확도,1.0
+report,이상치 검출,3/3
+report,금지·단정 표현(건),0
+intake,유형 분류 정확도,0.7
+intake,라우팅 정확도,0.65
+intake,되물음 적정성,0/3

@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find /Users/youyoungcheon/Desktop/doers_final -type f -not -path '*/.git/*' 2>/dev/null | head -50; echo \"---doers---\"; find /Users/youyoungcheon/Desktop/doers -type f -not -path '*/.git/*' -not -path '*/node_modules/*' 2>/dev/null | head -100)",
+      "Read(//Users/youyoungcheon/Desktop/doers/**)",
+      "Bash(yt-dlp --version)",
+      "Bash(python3 -c \"import matplotlib; print\\('matplotlib', matplotlib.__version__\\)\")",
+      "Bash(python3 -)",
+      "Bash(python3 src/eval.py --tag v1 --compare v0)",
+      "Bash(timeout 180 python3 src/check_agent.py \"https://www.youtube.com/watch?v=p130-EhMYCk\")",
+      "Bash(python3 -m json.tool data/products.json)",
+      "Bash(python3 -m json.tool data/labels_check.json)",
+      "Bash(grep -rniE \"\\(api[_-]?key|secret|token|password|Authorization|sk-[a-zA-Z0-9]{10,}\\)\" --include=\"*.py\" --include=\"*.json\" --include=\"*.md\" .)",
+      "Bash(grep -rniE \"\\(api[_-]?key|secret|token|password|Authorization|sk-[a-zA-Z0-9]{10,}|AKIA[0-9A-Z]{16}\\)\" --include=\"*.py\" --include=\"*.json\" --include=\"*.md\" --include=\"*.csv\" .)",
+      "Read(//Users/youyoungcheon/Desktop/**)",
+      "Read(//Users/youyoungcheon/**)",
+      "Bash(git -C /Users/youyoungcheon remote -v)",
+      "Bash(git -C /Users/youyoungcheon status --short --ignored=no)",
+      "Bash(git -C /Users/youyoungcheon log --oneline -20)",
+      "Bash(git -C /Users/youyoungcheon ls-files)",
+      "Bash(python3 -c \"import json; d=json.load\\(open\\('out/check/cache/p130-EhMYCk.json'\\)\\); print\\('duration' , d.get\\('title'\\)\\)\")",
+      "Bash(python3 -c \"import json,sys; d=json.load\\(sys.stdin\\); print\\(list\\(d.keys\\(\\)\\)\\); print\\(d.get\\('title'\\)\\); print\\(len\\(d.get\\('cues',[]\\)\\), 'cues'\\); print\\(d.get\\('cues',[]\\)[-3:] if d.get\\('cues'\\) else None\\)\")",
+      "Bash(grep -rniE \"[a-z0-9._%+-]+@[a-z0-9.-]+\\\\.[a-z]{2,}\" --include=\"*.json\" --include=\"*.md\" --include=\"*.csv\" --include=\"*.py\" .)",
+      "Bash(grep -rniE \"01[0-9]-[0-9]{3,4}-[0-9]{4}\" .)"
+    ]
+  }
+}

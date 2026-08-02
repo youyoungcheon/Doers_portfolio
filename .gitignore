@@ -1,0 +1,9 @@
+# OS/에디터
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# 실영상 자막 캐시 — 저작권/ToS 리스크로 커밋 금지 (재실행하면 자동 재생성됨)
+out/check/cache/

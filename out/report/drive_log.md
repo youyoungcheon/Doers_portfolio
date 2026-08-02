@@ -1,0 +1,7 @@
+- upload: /Users/youyoungcheon/Desktop/doers_final/out/report/BRAND_A_2026-W30.md → mock://drive/BRAND_A_2026-W30.md
+- upload: /Users/youyoungcheon/Desktop/doers_final/out/report/BRAND_B_2026-W30.md → mock://drive/BRAND_B_2026-W30.md
+- upload: /Users/youyoungcheon/Desktop/doers_final/out/report/BRAND_C_2026-W30.md → mock://drive/BRAND_C_2026-W30.md
+- upload: /Users/youyoungcheon/Desktop/doers_final/out/report/BRAND_D_2026-W30.md → mock://drive/BRAND_D_2026-W30.md
+- upload: /Users/youyoungcheon/Desktop/doers_final/out/report/BRAND_E_2026-W30.md → mock://drive/BRAND_E_2026-W30.md
+- upload: /Users/youyoungcheon/Desktop/doers_final/out/report/BRAND_A_2026-W29.md → mock://drive/BRAND_A_2026-W29.md
+- upload: /Users/youyoungcheon/Desktop/doers_final/out/report/BRAND_B_2026-W30.md → mock://drive/BRAND_B_2026-W30.md

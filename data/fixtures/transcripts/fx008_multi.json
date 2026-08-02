@@ -1,0 +1,13 @@
+{
+  "video_id": "fx008_multi",
+  "title": "스킨케어 루틴 + 겨울 준비",
+  "has_transcript": true,
+  "description": "디어스킨 https://zvzo.com/brand/d?utm_content=d-toner\n포레스트랩 https://zvzo.com/brand/f?utm_content=f-serum\n유니클로 https://zvzo.com/brand/uniqlo?utm_content=uniqlo-heattech\n협찬 아님 https://smartstore.example.com/xyz123",
+  "chapters": [],
+  "cues": [
+    {"start": 40, "end": 60, "text": "먼저 디어스킨 수분 토너로 시작해요"},
+    {"start": 100, "end": 120, "text": "그다음 포레스트랩 그린 세럼 바르고요"},
+    {"start": 200, "end": 220, "text": "겨울 준비로 유니클로 히트텍도 꺼냈어요"},
+    {"start": 300, "end": 315, "text": "이따가 크림 파스타 먹으러 갈 거예요"}
+  ]
+}

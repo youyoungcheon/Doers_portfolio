@@ -1,0 +1,105 @@
+{
+  "brands": [
+    {
+      "brand_id": "UNIQLO",
+      "brand_name": "유니클로",
+      "aliases": ["uniqlo", "유니클로", "유니끌로", "ユニクロ", "유니 클로"],
+      "products": [
+        {"id": "uniqlo-ut", "name": "UT 티셔츠", "aliases": ["ut", "유티", "그래픽 티", "티셔츠"]},
+        {"id": "uniqlo-airism", "name": "에어리즘", "aliases": ["airism", "에어리즘", "에어리 즘", "에어리슴"]},
+        {"id": "uniqlo-heattech", "name": "히트텍", "aliases": ["heattech", "히트텍", "히트 텍", "힛텍"]}
+      ],
+      "zvzo_url": "https://zvzo.com/brand/uniqlo"
+    },
+    {
+      "brand_id": "BRAND_A",
+      "brand_name": "브랜드에이",
+      "aliases": ["brand a", "브랜드 에이", "브랜드A", "브에이", "비랜드에이"],
+      "products": [
+        {"id": "a-hoodie", "name": "오버핏 후드", "aliases": ["후드티", "후드", "오버핏후드", "후디"]},
+        {"id": "a-jogger", "name": "조거 팬츠", "aliases": ["조거", "조거팬츠", "죠거"]}
+      ],
+      "zvzo_url": "https://zvzo.com/brand/a"
+    },
+    {
+      "brand_id": "BRAND_B",
+      "brand_name": "브랜드비",
+      "aliases": ["brand b", "브랜드 비", "브랜드B", "브비"],
+      "products": [
+        {"id": "b-tee", "name": "베이직 티", "aliases": ["베이직티", "베이직 티셔츠", "무지티"]},
+        {"id": "b-cargo", "name": "카고 팬츠", "aliases": ["카고", "카고바지", "까고팬츠"]}
+      ],
+      "zvzo_url": "https://zvzo.com/brand/b"
+    },
+    {
+      "brand_id": "BRAND_C",
+      "brand_name": "브랜드씨",
+      "aliases": ["brand c", "브랜드 씨", "브랜드C", "브씨", "브랜드시"],
+      "products": [
+        {"id": "c-knit", "name": "울 니트", "aliases": ["니트", "울니트", "스웨터"]},
+        {"id": "c-coat", "name": "발마칸 코트", "aliases": ["발마칸", "코트", "발마칸코트"]}
+      ],
+      "zvzo_url": "https://zvzo.com/brand/c"
+    },
+    {
+      "brand_id": "BRAND_D",
+      "brand_name": "디어스킨",
+      "aliases": ["dearskin", "디어스킨", "디어 스킨", "디얼스킨"],
+      "products": [
+        {"id": "d-toner", "name": "수분 토너", "aliases": ["토너", "수분토너", "스킨"]},
+        {"id": "d-cream", "name": "장벽 크림", "aliases": ["크림", "장벽크림", "수분크림"]}
+      ],
+      "zvzo_url": "https://zvzo.com/brand/d"
+    },
+    {
+      "brand_id": "BRAND_E",
+      "brand_name": "이스트라운지",
+      "aliases": ["east lounge", "이스트라운지", "이스트 라운지", "이라"],
+      "products": [
+        {"id": "e-slacks", "name": "와이드 슬랙스", "aliases": ["슬랙스", "와이드슬랙스", "슬렉스"]},
+        {"id": "e-shirt", "name": "옥스포드 셔츠", "aliases": ["셔츠", "옥스포드", "남방"]}
+      ],
+      "zvzo_url": "https://zvzo.com/brand/e"
+    },
+    {
+      "brand_id": "BRAND_F",
+      "brand_name": "포레스트랩",
+      "aliases": ["forest lab", "포레스트랩", "포레스트 랩", "포랩"],
+      "products": [
+        {"id": "f-serum", "name": "그린 세럼", "aliases": ["세럼", "그린세럼", "쎄럼"]},
+        {"id": "f-mask", "name": "카밍 마스크팩", "aliases": ["마스크팩", "팩", "마스크 팩"]}
+      ],
+      "zvzo_url": "https://zvzo.com/brand/f"
+    },
+    {
+      "brand_id": "BRAND_G",
+      "brand_name": "그리드나인",
+      "aliases": ["grid9", "grid nine", "그리드나인", "그리드 나인", "구디나인"],
+      "products": [
+        {"id": "g-sneaker", "name": "코트 스니커즈", "aliases": ["스니커즈", "운동화", "스니커"]},
+        {"id": "g-cap", "name": "볼캡", "aliases": ["볼캡", "모자", "캡"]}
+      ],
+      "zvzo_url": "https://zvzo.com/brand/g"
+    },
+    {
+      "brand_id": "BRAND_H",
+      "brand_name": "하루온",
+      "aliases": ["haruon", "하루온", "하루 온"],
+      "products": [
+        {"id": "h-vita", "name": "비타민C 앰플", "aliases": ["앰플", "비타민 앰플", "비타씨"]},
+        {"id": "h-sun", "name": "톤업 선크림", "aliases": ["선크림", "썬크림", "톤업선크림"]}
+      ],
+      "zvzo_url": "https://zvzo.com/brand/h"
+    },
+    {
+      "brand_id": "BRAND_I",
+      "brand_name": "무브먼트서울",
+      "aliases": ["movement seoul", "무브먼트서울", "무브먼트 서울", "뭅서울", "무브서울"],
+      "products": [
+        {"id": "i-leggings", "name": "하이웨스트 레깅스", "aliases": ["레깅스", "레깅쓰", "요가복"]},
+        {"id": "i-bra", "name": "스포츠 브라", "aliases": ["스포츠브라", "브라탑"]}
+      ],
+      "zvzo_url": "https://zvzo.com/brand/i"
+    }
+  ]
+}

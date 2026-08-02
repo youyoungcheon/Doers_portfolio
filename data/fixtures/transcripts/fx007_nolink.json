@@ -1,0 +1,12 @@
+{
+  "video_id": "fx007_nolink",
+  "title": "요즘 쓰는 앰플",
+  "has_transcript": true,
+  "description": "재밌게 봐주세요",
+  "chapters": [],
+  "cues": [
+    {"start": 20, "end": 30, "text": "오늘은 요즘 쓰는 스킨케어 이야기예요"},
+    {"start": 55, "end": 75, "text": "하루온 비타민 앰플을 요즘 아침마다 써요 흡수가 빨라요"},
+    {"start": 130, "end": 140, "text": "다음 영상에서 만나요"}
+  ]
+}
